@@ -1,0 +1,14 @@
+# Compiled programs
+chemcalc
+chemcalc.exe
+*.o
+*.out
+
+# Runtime history
+history.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
